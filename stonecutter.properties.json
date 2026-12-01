@@ -1,16 +1,16 @@
 {
   "26.4": {
     "fabric": {
-      "api": "0.167.1+26.4",
-      "modmenu": "22.0.0-alpha.7",
-      "minecraft": "26.4-pre-2",
-      "constraints": "26.4-pre.2"
+      "api": "0.168.0+26.4",
+      "modmenu": "22.0.0-alpha.8",
+      "minecraft": "26.4-pre-3",
+      "constraints": "26.4-pre.3"
     }
   },
   "26.3": {
     "fabric": {
-      "api": "0.167.0+26.3",
-      "modmenu": "21.0.1"
+      "api": "0.168.0+26.3",
+      "modmenu": "21.0.2"
     },
     "forge": {
       "loader": "26.3-66.1.9",
@@ -24,7 +24,7 @@
   "26.2": {
     "fabric": {
       "api": "0.161.0+26.2",
-      "modmenu": "20.0.3"
+      "modmenu": "20.0.4"
     },
     "forge": {
       "loader": "26.2-65.1.6",
