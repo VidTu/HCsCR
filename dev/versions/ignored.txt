@@ -32,4 +32,3 @@
 
 # Snapshots.
 26.4-forge
-26.4-neoforge
