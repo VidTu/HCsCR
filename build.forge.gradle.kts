@@ -90,7 +90,12 @@ sc {
     properties.tags(mcv, "forge")
 
     // Stonecutter swaps.
-    swaps["extract_level"] = if (mcp >= "1.20.1") "final Level $1 = $2.level();" else "final Level $1 = $2.level;"
+    swaps["extract_level"] = when {
+        (mcp >= "1.20.1") -> "final Level $1 = $2.level();"
+        // TODO(VidTu): Forge 1.16.5 preprocessing edge case.
+        (mcp eq "1.16.5") -> "final World $1 = $2.level;"
+        else -> "final Level $1 = $2.level;"
+    }
     swaps["remove_entity"] = if (mcp >= "1.17.1") "$1.discard();" else "$1.remove();"
     swaps["set_screen"] = if (mcp >= "26.2") "$1.gui.setScreen($2);" else "$1.setScreen($2);"
 

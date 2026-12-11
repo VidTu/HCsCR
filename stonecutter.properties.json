@@ -5,7 +5,7 @@
       "modmenu": "22.0.0-rc.1"
     },
     "forge": {
-      "loader": "26.4-67.0.0",
+      "loader": "26.4-67.0.2",
       "constraints": "[67,68)"
     },
     "neoforge": {
