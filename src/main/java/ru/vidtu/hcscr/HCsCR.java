@@ -30,7 +30,7 @@ import net.minecraft.util.profiling.ProfilerFiller;
 // TODO(VidTu): Forge 1.16.5 preprocessing edge case. (see build.forge.gradle.kts)
 //? if forge && 1.16.5 {
 /*import net.minecraft.util.Identifier;
-*///? } else {
+*///?} else {
 import net.minecraft.resources.Identifier;
 //?}
 import org.apache.logging.log4j.LogManager;
