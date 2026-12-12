@@ -200,7 +200,7 @@ public final class ConfigScreen extends Screen {
 
         // Close the screen.
         //$ set_screen 'minecraft' 'this.parent'
-        minecraft.gui.setScreen(this.parent);// Implicit NPE for 'minecraft'
+        minecraft.gui.setScreen(this.parent);
     }
 
     /**
@@ -456,17 +456,17 @@ public final class ConfigScreen extends Screen {
             }
 
             //? if <1.19.4 {
-            /^/^¹*
+            /^/^*
              * A tooltip, split into lines to look like in modern versions.
              *
              * @see Constants#TOOLTIP_WIDTH
-             ¹^/
+             ^/
             private final List<FormattedCharSequence> tip = font.split(tooltip, Constants.TOOLTIP_WIDTH); // Implicit NPE for 'tooltip'
 
-            /^¹*
+            /^*
              * Last time when the mouse was NOT over this checkbox in units of {@link System#nanoTime()}.
-             ¹^/
-            private /^¹non-final¹^/ long lastAway = System.nanoTime();
+             ^/
+            private /^non-final^/ long lastAway = System.nanoTime();
 
             @SuppressWarnings("ParameterNameDiffersFromOverriddenParameter") // <- Parameter names are not provided by Mojmap.
             @Override

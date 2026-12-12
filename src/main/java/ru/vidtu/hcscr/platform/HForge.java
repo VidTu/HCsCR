@@ -169,13 +169,13 @@ public final class HForge {
     private static final Logger LOGGER = LogManager.getLogger("HCsCR/HForge");
 
     //? if neoforge {
-    /^/^¹*
+    /^/^*
      * Creates and loads a new mod.
      *
      * @param container Current mod container
      * @param bus       Loading event bus
      * @apiNote Do not call, called by Forge
-     ¹^/
+     ^/
     public HForge(final ModContainer container, final IEventBus bus) {
         // Validate.
         if (Variables.DEBUG_ASSERTS) {
@@ -195,11 +195,11 @@ public final class HForge {
             assert (ctx != null) : "HCsCR: Parameter 'ctx' is null. (mod: " + this + ')';
         }
     //?} else {
-    /^/^¹*
+    /^/^*
      * Creates a new mod.
      *
      * @apiNote Do not call, called by Forge
-     ¹^/
+     ^/
     public HForge() {
         // Get the context.
         FMLJavaModLoadingContext ctx = FMLJavaModLoadingContext.get();
@@ -279,10 +279,10 @@ public final class HForge {
 
         // Register the binds.
         //? if >=1.21.10 {
-        /^final EventBus<RegisterKeyMappingsEvent> bus = RegisterKeyMappingsEvent.BUS;
-        ^///?} elif >=1.21.8 {
-        final EventBus<RegisterKeyMappingsEvent> bus = RegisterKeyMappingsEvent.getBus(ctx.getModBusGroup()); // Implicit NPE for 'ctx'
-        //?} elif !neoforge {
+        final EventBus<RegisterKeyMappingsEvent> bus = RegisterKeyMappingsEvent.BUS;
+        //?} elif >=1.21.8 {
+        /^final EventBus<RegisterKeyMappingsEvent> bus = RegisterKeyMappingsEvent.getBus(ctx.getModBusGroup()); // Implicit NPE for 'ctx'
+        ^///?} elif !neoforge {
         /^final IEventBus bus = ctx.getModEventBus(); // Implicit NPE for 'ctx'
         ^///?}
         //? if >=1.19.2 {
