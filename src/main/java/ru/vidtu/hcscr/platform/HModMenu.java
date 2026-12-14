@@ -64,7 +64,7 @@ public final class HModMenu implements ModMenuApi {
     @Contract(pure = true)
     @Override
     public ConfigScreenFactory<ConfigScreen> getModConfigScreenFactory() {
-        return ConfigScreen::new; // No need to use singletons, called once.
+        return ConfigScreen::new;
     }
 
     @Contract(pure = true)
