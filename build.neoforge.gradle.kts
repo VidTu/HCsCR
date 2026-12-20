@@ -176,8 +176,7 @@ sourceSets.main {
         templates(rootDir.resolve("src/main/java-templates"))
 
         // Expand compile-time variables.
-        val fallbackProvider = providers.gradleProperty("ru.vidtu.hcscr.debug")
-            .orElse(provider { "${gradle.taskGraph.allTasks.any { it.name == "runClient" }}" })
+        val fallbackProvider = providers.gradleProperty("ru.vidtu.hcscr.debug").orElse("false")
         property("debugAsserts", providers.gradleProperty("ru.vidtu.hcscr.debug.asserts").orElse(fallbackProvider))
         property("debugLogs", providers.gradleProperty("ru.vidtu.hcscr.debug.logs").orElse(fallbackProvider))
         property("debugProfiler", providers.gradleProperty("ru.vidtu.hcscr.debug.profiler").orElse(fallbackProvider))
@@ -263,5 +262,5 @@ tasks.withType<Jar> {
 
 // Output into "build/libs" instead of "versions/<version>/build/libs".
 tasks.withType<Jar> {
-    destinationDirectory = rootProject.layout.buildDirectory.file("libs").get().asFile
+    destinationDirectory = rootDir.resolve("build/libs")
 }
