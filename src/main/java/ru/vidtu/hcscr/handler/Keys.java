@@ -251,7 +251,7 @@ public final class Keys {
             //~ if >=26.2 'gui' -> 'gui.hud' {
             client.gui.hud.setOverlayMessage(message, /*animate=*/false); // Implicit NPE for 'client'
             //~}
-            //~ if >=26.4 '/*, volume=0.25f*/' -> ', /*volume=*/0.25f' {
+            //~ if >=26.4.1 '/*, volume=0.25f*/' -> ', /*volume=*/0.25f' {
             client.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_PLING, /*pitch=*/(newState ? 2.0f : 0.0f), /*volume=*/0.25f));
             //~}
 

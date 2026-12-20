@@ -216,7 +216,7 @@ public final class ConfigScreen extends Screen {
     @SuppressWarnings("ParameterNameDiffersFromOverriddenParameter") // <- Mojmap didn't provide parameter names.
     @DoNotCall("Called by Minecraft")
     @Override
-    //? if >=26.4 {
+    //? if >=26.4.1 {
     public void extractRenderState(final GuiGraphicsExtractor graphics) {
     //?} elif >=26.1.2 {
     /*public void extractRenderState(final GuiGraphicsExtractor graphics, final int mouseX, final int mouseY, final float tickDelta) {
@@ -228,7 +228,7 @@ public final class ConfigScreen extends Screen {
         // Extract and validate.
         final Font font = this.font;
         if (Variables.DEBUG_ASSERTS) {
-            //? if >=26.4 {
+            //? if >=26.4.1 {
             assert (graphics != null) : "HCsCR: Parameter 'graphics' is null. (screen: " + this + ')';
             assert (font != null) : "HCsCR: Font is null. (graphics: " + graphics + ", screen: " + this + ')';
             final Minecraft minecraft = this.minecraft;
@@ -251,7 +251,7 @@ public final class ConfigScreen extends Screen {
         *///?}
 
         // Render widgets.
-        //? if >=26.4 {
+        //? if >=26.4.1 {
         super.extractRenderState(graphics); // Implicit NPE for 'graphics'
         //?} elif >=26.1.2 {
         /*super.extractRenderState(graphics, mouseX, mouseY, tickDelta); // Implicit NPE for 'graphics'
