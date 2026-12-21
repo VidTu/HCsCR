@@ -9,7 +9,7 @@
       "constraints": "[68,69)"
     },
     "neoforge": {
-      "loader": "26.4.1.4-beta",
+      "loader": "26.4.1.5-beta",
       "constraints": "[26.4.1-beta,26.4.2)"
     }
   },
