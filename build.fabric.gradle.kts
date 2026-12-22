@@ -129,7 +129,7 @@ tasks.withType<RunGameTask> {
 // Repositories for dependencies.
 repositories {
     // By default, Loom adds:
-    // 1. Local repos. (we don't care much them, they are local, useful)
+    // 1. Local repos. (we don't touch them)
     // 2. "Fabric" repo pointing to "maven.fabricmc.net". (we reconfigure it to use only some artifacts)
     // 3. "Mojang" repo pointing to "libraries.minecraft.net". (we reconfigure it to use only some artifacts)
     // 4. "MavenRepo" repo pointing to Maven central, we remove it to add it in the end later.
@@ -149,7 +149,7 @@ repositories {
     }
     remove(getByName("MavenRepo")) // REMOVE: Maven Central. (Main)
 
-    // Declare additional repositories.
+    // Declare actual repositories.
     maven("https://maven.terraformersmc.com/releases/") { // ModMenu.
         content {
             includeGroupAndSubgroups("com.terraformersmc")
