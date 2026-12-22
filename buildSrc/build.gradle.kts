@@ -38,7 +38,8 @@ base.archivesName = "HCsCR_buildSrc"
 description = "Remove your end crystals before the server even knows you hit 'em! (buildSrc)"
 
 repositories {
-    mavenCentral()
+    maven("https://maven-central.storage-download.googleapis.com/maven2/") // Maven Central. (Mirror)
+    mavenCentral() // Maven Central. (Main)
 }
 
 dependencies {
